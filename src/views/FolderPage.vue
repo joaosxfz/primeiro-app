@@ -21,7 +21,7 @@
         <p>
           Explore
           <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components"
-            >UI Components</a
+            >Meu Primeiro App</a
           >
         </p>
       </div>
