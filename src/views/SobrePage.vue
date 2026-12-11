@@ -8,24 +8,14 @@
             </ion-toolbar>
         </ion-header>
         <ion-content>
-            <ion-title>Olá contato</ion-title>
-            <ion-button shape="round" fill="solid" size="large" :disabled="desabilitarBotao"
-                @click="incrementar()">Contar
-                <ion-icon slot="icon-only" :icon="addOutline"></ion-icon>
-
-            </ion-button>
-
-            <ion-title>{{ valor }}</ion-title>
+            <div class="ion-text-center ion-padding">
+                <h2> versão 1.0</h2>
+                <h1>João Victor</h1>
+            </div>
         </ion-content>
     </ion-page>
 </template>
 
-
 <script setup lang="ts">
-import { IonContent, IonTitle, IonButton, IonPage, IonHeader, IonToolbar, IonButtons } from '@ionic/vue';
-import { addOutline } from 'ionicons/icons';
-import { ref, computed } from 'vue';
-
-
-
+import { IonContent, IonButton, IonPage, IonHeader, IonToolbar, IonButtons } from '@ionic/vue';
 </script>
