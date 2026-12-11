@@ -10,6 +10,10 @@ const routes: RouteRecordRaw[] = [
     path: '/folder/:id',
     component: () => import('../views/FolderPage.vue'),
   },
+  {
+    path: '/contatos',
+    component: () => import('../views/ContatosPage.vue'),
+  }
 ];
 
 const router = createRouter({
